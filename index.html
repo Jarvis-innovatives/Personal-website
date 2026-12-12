@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jarvis Lameck — IT Expert & Software Developer</title>
+  <meta name="description" content="Portfolio and blog of Jarvis Lameck Magira: CCNA, networking, cybersecurity, mobile app development, and technology innovation from Dar es Salaam, Tanzania.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="paper-grain text-stone-900 min-h-screen flex flex-col">
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-50 paper-grain border-b border-[var(--color-gilded)]/40 backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+      <a href="index.html#top" class="font-display text-2xl font-bold text-[var(--color-ink)]">
+        Jarvis<span class="text-[var(--color-burgundy)]">.</span>
+      </a>
+      <nav class="hidden gap-7 md:flex items-center">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#mindset" class="nav-link">Mindset</a>
+        <a href="#certs" class="nav-link">Certifications</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="hidden md:flex items-center gap-3">
+        <a href="#contact" class="btn-primary">
+          Hire me <span>&rarr;</span>
+        </a>
+      </div>
+      <button id="mobile-menu-toggle" class="md:hidden text-2xl p-2 text-stone-800">
+        ☰
+      </button>
+    </div>
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="hidden md:hidden border-t border-[var(--color-gilded)]/30 bg-[var(--color-parchment)] px-6 py-4 space-y-3 font-serif text-lg">
+      <a href="#about" class="block text-stone-800 hover:text-[var(--color-burgundy)]">About</a>
+      <a href="#skills" class="block text-stone-800 hover:text-[var(--color-burgundy)]">Skills</a>
+      <a href="#projects" class="block text-stone-800 hover:text-[var(--color-burgundy)]">Projects</a>
+      <a href="#mindset" class="block text-stone-800 hover:text-[var(--color-burgundy)]">Mindset</a>
+      <a href="#certs" class="block text-stone-800 hover:text-[var(--color-burgundy)]">Certifications</a>
+      <a href="blog.html" class="block text-stone-800 hover:text-[var(--color-burgundy)]">Blog</a>
+      <a href="#contact" class="block text-stone-800 hover:text-[var(--color-burgundy)]">Contact</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1">
+
+    <!-- Hero Section -->
+    <section id="top" class="paper-grain relative overflow-hidden">
+      <div class="absolute -top-32 -left-32 h-96 w-96 rounded-full bg-[var(--color-burgundy)]/15 blur-3xl"></div>
+      <div class="absolute -bottom-32 -right-32 h-96 w-96 rounded-full bg-[var(--color-emerald)]/15 blur-3xl"></div>
+      <div class="relative mx-auto max-w-3xl px-6 py-20 text-center md:py-28">
+        <p class="font-serif italic text-[var(--color-burgundy)] text-xl mb-4">
+          ~ Portfolio &amp; Personal Journal ~
+        </p>
+        <h1 class="font-display text-5xl sm:text-7xl md:text-8xl font-black leading-tight text-[var(--color-ink)] flex flex-wrap justify-center items-center gap-x-4 gap-y-1">
+          <span>Jarvis</span>
+          <span class="italic font-medium text-[var(--color-burgundy)]">Lameck</span>
+        </h1>
+        <div class="ornate-divider mx-auto my-7 max-w-md"><span>✦</span></div>
+        <h2 class="font-serif text-2xl md:text-3xl text-[var(--color-ink)]/85">
+          IT Expert &amp; Software Developer
+        </h2>
+        <p class="mx-auto mt-6 max-w-xl text-[var(--color-ink)]/75 leading-relaxed font-serif text-lg">
+          I am an IT expert, Cisco Certified Network Associate (CCNA), and software developer passionate about networking, cybersecurity, mobile app development, and technology innovation in Tanzania.
+        </p>
+        <div class="mt-10 flex flex-wrap justify-center gap-4">
+          <a href="#projects" class="btn-primary">
+            View My Projects <span>&rarr;</span>
+          </a>
+          <a href="blog.html" class="btn-secondary">
+            Read My Blog
+          </a>
+          <a href="#contact" class="btn-gold">
+            Contact Me
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="ornate-divider max-w-4xl mx-auto my-4"><span>✦</span></div>
+
+    <!-- Chapter I: About Me -->
+    <section id="about" class="paper-grain">
+      <div class="mx-auto max-w-7xl px-6 py-20">
+        <div class="text-center mb-14">
+          <p class="font-serif italic text-lg text-[var(--color-burgundy)]">~ Chapter I ~</p>
+          <h2 class="font-display text-4xl md:text-6xl font-bold mt-2 text-[var(--color-ink)]">About Me</h2>
+          <div class="ornate-divider mx-auto mt-5 w-48"><span>✦</span></div>
+        </div>
+        <div class="grid gap-12 md:grid-cols-[0.9fr_1.1fr] items-start">
+          <div class="portrait-frame max-w-md mx-auto md:mx-0 rotate-[1.5deg]">
+            <img src="images/banner-network.jpg" alt="Jarvis Lameck" class="block w-full rounded-sm aspect-[4/5] object-cover" />
+          </div>
+          <div class="font-serif text-[19px] leading-[1.85] text-[var(--color-ink)]/85 space-y-5">
+            <p class="drop-cap">
+              My name is Jarvis Lameck Magira, an aspiring technology professional and digital innovator currently pursuing my studies at the Dar es Salaam Institute of Technology (DIT). I am passionate about information technology, networking, software development, and creating innovative digital solutions that address real-world challenges.
+            </p>
+            <p>
+              Throughout my academic and professional journey, I have gained valuable experience providing IT support and solving technical issues at the Tanzania Communications Regulatory Authority (TCRA), TRA, and other organizations — strengthening my skills in troubleshooting, network administration, and system support.
+            </p>
+            <p>
+              As a Cisco Certified Network Associate (CCNA), I have a strong foundation in computer networking, network security, and infrastructure management. I am also a mobile application developer dedicated to building solutions that improve efficiency, accessibility, and user experience.
+            </p>
+            <p>
+              I am the creator of CoverPage — a digital platform that helps students generate professional academic cover pages quickly and easily. My vision is to keep innovating, advance cybersecurity awareness, and contribute to the growth of the technology sector in Tanzania and beyond.
+            </p>
+            <div class="border-l-4 border-[var(--color-burgundy)] pl-4 py-2 italic text-[var(--color-burgundy)] text-xl font-display mt-4">
+              “I believe technology has the power to transform lives.”
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter II: Craft & Skills -->
+    <section id="skills" class="bg-[var(--color-ink)] text-[var(--color-parchment)] py-24">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="text-center mb-14">
+          <p class="font-serif italic text-lg text-[var(--color-gilded)]">~ Chapter II ~</p>
+          <h2 class="font-display text-4xl md:text-6xl font-bold mt-2 text-[var(--color-parchment)]">Craft &amp; Skills</h2>
+          <div class="ornate-divider mx-auto mt-5 w-48"><span>✦</span></div>
+          <p class="font-serif text-stone-300 max-w-2xl mx-auto mt-4 text-lg">
+            A comprehensive breakdown of domain capabilities, technical expertise, and hands-on IT proficiency.
+          </p>
+        </div>
+
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Skill 1 -->
+          <div class="group relative overflow-hidden rounded-md border-2 border-stone-900 bg-stone-900/60 transition duration-500 hover:border-stone-900 shadow-md">
+            <div class="relative h-44 overflow-hidden">
+              <img src="images/banner-mobile.jpg" alt="Software Development" class="h-full w-full object-cover opacity-60 group-hover:scale-110 group-hover:opacity-85 transition duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent to-transparent"></div>
+              <span class="absolute bottom-3 left-3 rounded bg-[var(--color-royal)] px-2.5 py-1 text-xs font-semibold text-white">Full-Stack &amp; Web</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display text-2xl font-bold text-[var(--color-parchment)]">Software Development</h3>
+              <p class="font-serif mt-2 text-stone-300 leading-relaxed text-[16px]">
+                Building robust, user-centric web and mobile applications using Python, Django, React, TypeScript, and modern REST APIs with clean architecture.
+              </p>
+            </div>
+          </div>
+
+          <!-- Skill 2 -->
+          <div class="group relative overflow-hidden rounded-md border-2 border-stone-900 bg-stone-900/60 transition duration-500 hover:border-stone-900 shadow-md">
+            <div class="relative h-44 overflow-hidden">
+              <img src="images/banner-network.jpg" alt="Networking Support" class="h-full w-full object-cover opacity-60 group-hover:scale-110 group-hover:opacity-85 transition duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent to-transparent"></div>
+              <span class="absolute bottom-3 left-3 rounded bg-[var(--color-emerald)] px-2.5 py-1 text-xs font-semibold text-white">Cisco CCNA</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display text-2xl font-bold text-[var(--color-parchment)]">Networking &amp; Routing</h3>
+              <p class="font-serif mt-2 text-stone-300 leading-relaxed text-[16px]">
+                Configuring switches, routers, VLANs, subnetting, IPv4/IPv6 addressing, and securing enterprise network infrastructure with CCNA expertise.
+              </p>
+            </div>
+          </div>
+
+          <!-- Skill 3 -->
+          <div class="group relative overflow-hidden rounded-md border-2 border-stone-900 bg-stone-900/60 transition duration-500 hover:border-stone-900 shadow-md">
+            <div class="relative h-44 overflow-hidden">
+              <img src="images/banner-cyber.jpg" alt="Cybersecurity" class="h-full w-full object-cover opacity-60 group-hover:scale-110 group-hover:opacity-85 transition duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent to-transparent"></div>
+              <span class="absolute bottom-3 left-3 rounded bg-[var(--color-burgundy)] px-2.5 py-1 text-xs font-semibold text-white">Cyber Defense</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display text-2xl font-bold text-[var(--color-parchment)]">Cybersecurity Shield</h3>
+              <p class="font-serif mt-2 text-stone-300 leading-relaxed text-[16px]">
+                Hardening systems, threat mitigation, security policy implementation, raising security awareness, and protecting digital data assets.
+              </p>
+            </div>
+          </div>
+
+          <!-- Skill 4 -->
+          <div class="group relative overflow-hidden rounded-md border-2 border-stone-900 bg-stone-900/60 transition duration-500 hover:border-stone-900 shadow-md">
+            <div class="relative h-44 overflow-hidden">
+              <img src="images/banner-mobile.jpg" alt="Mobile Apps" class="h-full w-full object-cover opacity-60 group-hover:scale-110 group-hover:opacity-85 transition duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent to-transparent"></div>
+              <span class="absolute bottom-3 left-3 rounded bg-[var(--color-gilded-deep)] px-2.5 py-1 text-xs font-semibold text-white">Mobile Development</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display text-2xl font-bold text-[var(--color-parchment)]">Mobile Solutions</h3>
+              <p class="font-serif mt-2 text-stone-300 leading-relaxed text-[16px]">
+                Crafting responsive Android applications designed to solve student and business challenges with fast performance and intuitive navigation.
+              </p>
+            </div>
+          </div>
+
+          <!-- Skill 5 -->
+          <div class="group relative overflow-hidden rounded-md border-2 border-stone-900 bg-stone-900/60 transition duration-500 hover:border-stone-900 shadow-md">
+            <div class="relative h-44 overflow-hidden">
+              <img src="images/banner-server.jpg" alt="IT Support" class="h-full w-full object-cover opacity-60 group-hover:scale-110 group-hover:opacity-85 transition duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent to-transparent"></div>
+              <span class="absolute bottom-3 left-3 rounded bg-amber-700 px-2.5 py-1 text-xs font-semibold text-white">TCRA &amp; TRA Experience</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display text-2xl font-bold text-[var(--color-parchment)]">IT Infrastructure &amp; Support</h3>
+              <p class="font-serif mt-2 text-stone-300 leading-relaxed text-[16px]">
+                Hands-on IT technical support, hardware troubleshooting, system administration, and user assistance developed during key roles at TCRA &amp; TRA.
+              </p>
+            </div>
+          </div>
+
+          <!-- Skill 6 -->
+          <div class="group relative overflow-hidden rounded-md border-2 border-stone-900 bg-stone-900/60 transition duration-500 hover:border-stone-900 shadow-md">
+            <div class="relative h-44 overflow-hidden">
+              <img src="images/banner-server.jpg" alt="Database & Cloud" class="h-full w-full object-cover opacity-60 group-hover:scale-110 group-hover:opacity-85 transition duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent to-transparent"></div>
+              <span class="absolute bottom-3 left-3 rounded bg-indigo-700 px-2.5 py-1 text-xs font-semibold text-white">Database &amp; Data</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display text-2xl font-bold text-[var(--color-parchment)]">Database &amp; Data Systems</h3>
+              <p class="font-serif mt-2 text-stone-300 leading-relaxed text-[16px]">
+                Relational database design, SQL optimization, data integrity, automated backup strategies, and cloud storage integration for reliable systems.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter III: The CoverPage Project -->
+    <section id="projects" class="paper-grain py-24">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="grid gap-12 lg:grid-cols-[1fr_1.2fr] items-center">
+          <div>
+            <p class="font-serif italic text-lg text-[var(--color-burgundy)]">~ Chapter III ~</p>
+            <h3 class="font-display text-4xl md:text-5xl font-bold text-[var(--color-burgundy)] mt-1">CoverPage</h3>
+            <p class="font-serif italic text-xl mt-1 text-[var(--color-ink)]/70">Digital Cover Page Generator for Academic Excellence</p>
+            <div class="ornate-divider my-5 max-w-xs"><span>✦</span></div>
+            <p class="font-serif text-[18px] leading-[1.8] text-[var(--color-ink)]/85">
+              CoverPage is a modern digital platform designed to simplify and automate the process of creating academic cover pages. Students input their details and the system instantly produces a polished, professional cover page — saving time and ensuring consistency.
+            </p>
+            <ul class="mt-6 space-y-2.5 font-serif text-[18px] text-[var(--color-ink)]/85">
+              <li class="flex items-center gap-3"><span class="text-[var(--color-gilded-deep)]">✦</span> Fast &amp; automated cover page generation</li>
+              <li class="flex items-center gap-3"><span class="text-[var(--color-gilded-deep)]">✦</span> Clean, professional academic formatting</li>
+              <li class="flex items-center gap-3"><span class="text-[var(--color-gilded-deep)]">✦</span> User-friendly interface designed for university students</li>
+              <li class="flex items-center gap-3"><span class="text-[var(--color-gilded-deep)]">✦</span> Trusted by students across multiple higher learning institutions</li>
+            </ul>
+            <div class="mt-8">
+              <a href="https://coverpage.co.tz" target="_blank" rel="noreferrer" class="btn-primary">
+                Visit coverpage.co.tz <span>↗</span>
+              </a>
+            </div>
+          </div>
+          <div class="portrait-frame rotate-[-1deg] hover:rotate-0 transition duration-700">
+            <img src="images/Create Coverpage Online Free – Coverpage Maker - Google Chrome 25_06_2026 12_16_05.png" alt="CoverPage Screenshot" class="block w-full rounded-sm" onerror="this.src='images/coverpage-mockup.jpg'" />
+            <p class="font-serif italic text-center text-sm text-stone-600 mt-2">Screenshot of the CoverPage Platform Interface</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter IV: Manifestation & Mindset -->
+    <section id="mindset" class="relative overflow-hidden bg-[var(--color-ink)] text-[var(--color-parchment)] py-24">
+      <div class="absolute inset-0 opacity-15">
+        <img src="images/banner-server.jpg" alt="" class="h-full w-full object-cover" />
+      </div>
+      <div class="relative mx-auto max-w-5xl px-6 text-center">
+        <p class="font-serif italic text-[var(--color-gilded)] text-lg">~ Chapter IV ~</p>
+        <h2 class="font-display text-4xl md:text-6xl font-bold mt-2">Manifestation &amp; Mindset</h2>
+        <div class="ornate-divider mx-auto mt-5 w-48"><span>✦</span></div>
+
+        <div class="my-8">
+          <span class="font-display text-6xl text-[var(--color-gilded)] leading-none">“</span>
+          <p class="font-display italic text-3xl md:text-5xl leading-tight text-[var(--color-parchment)]">
+            The thing happens at the point you stop chasing it.
+          </p>
+        </div>
+
+        <div class="mt-8 max-w-3xl mx-auto space-y-5 font-serif text-lg text-stone-200 leading-[1.85] text-left md:text-center">
+          <p>
+            One lesson I have learned in life is that opportunities, success, and growth often come when we focus on improving ourselves rather than obsessing over outcomes. Constantly chasing something creates pressure and frustration, while patience, preparation, and consistent effort allow things to unfold naturally.
+          </p>
+          <p>
+            Manifestation is not just about wishing for success — it is about becoming the person who is ready for it. Work on your skills, stay disciplined, trust the process, and allow the right opportunities to find you.
+          </p>
+        </div>
+
+        <!-- Video Framing Container -->
+        <div class="mt-12 mx-auto max-w-3xl video-frame-container">
+          <p class="font-serif italic text-[var(--color-gilded)] mb-3 text-center">— Visual Reflection on Manifestation &amp; Mindset —</p>
+          <div class="aspect-video w-full overflow-hidden rounded bg-black">
+            <video controls playsinline preload="metadata" poster="images/banner-server.jpg" class="w-full h-full object-cover">
+              <source src="video/manifestation.mp4" type="video/mp4">
+              Your browser does not support HTML5 video playback.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter V: Kind Words -->
+    <section id="testimonials" class="paper-grain py-20">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="text-center mb-14">
+          <p class="font-serif italic text-lg text-[var(--color-burgundy)]">~ Chapter V ~</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold mt-2 text-[var(--color-ink)]">Kind Words</h2>
+          <div class="ornate-divider mx-auto mt-5 w-48"><span>✦</span></div>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          <figure class="rounded-md border-2 border-stone-900 bg-[var(--color-parchment-deep)] p-7 shadow-md">
+            <span class="text-3xl text-[var(--color-burgundy)]">“</span>
+            <blockquote class="font-serif italic text-[18px] text-stone-900 leading-[1.7]">
+              CoverPage saved me hours every week. Submitting assignments has never looked this professional.
+            </blockquote>
+            <figcaption class="mt-5 border-t-2 border-stone-900 pt-4">
+              <p class="font-display font-bold text-stone-900">Asha M.</p>
+              <p class="font-serif text-sm font-semibold text-stone-800">Student, UDSM</p>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-md border-2 border-stone-900 bg-[var(--color-parchment-deep)] p-7 shadow-md">
+            <span class="text-3xl text-[var(--color-burgundy)]">“</span>
+            <blockquote class="font-serif italic text-[18px] text-stone-900 leading-[1.7]">
+              Jarvis is meticulous with networks. He resolved issues our team had postponed for weeks.
+            </blockquote>
+            <figcaption class="mt-5 border-t-2 border-stone-900 pt-4">
+              <p class="font-display font-bold text-stone-900">Daniel K.</p>
+              <p class="font-serif text-sm font-semibold text-stone-800">IT Lead, Dar es Salaam</p>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-md border-2 border-stone-900 bg-[var(--color-parchment-deep)] p-7 shadow-md">
+            <span class="text-3xl text-[var(--color-burgundy)]">“</span>
+            <blockquote class="font-serif italic text-[18px] text-stone-900 leading-[1.7]">
+              A brilliant mind with a giving heart. His tutorials made subnetting and networking click for me.
+            </blockquote>
+            <figcaption class="mt-5 border-t-2 border-stone-900 pt-4">
+              <p class="font-display font-bold text-stone-900">Neema J.</p>
+              <p class="font-serif text-sm font-semibold text-stone-800">Student, DIT</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter VI: Certifications & Milestones -->
+    <section id="certs" class="bg-[var(--color-ink)] text-[var(--color-parchment)] py-24">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="text-center mb-14">
+          <p class="font-serif italic text-lg text-[var(--color-gilded)]">~ Chapter VI ~</p>
+          <h2 class="font-display text-4xl md:text-6xl font-bold mt-2">Certifications &amp; Milestones</h2>
+          <div class="ornate-divider mx-auto mt-5 w-48"><span>✦</span></div>
+        </div>
+
+        <div class="grid gap-10 md:grid-cols-2 mb-16 max-w-5xl mx-auto">
+          <div class="group text-center">
+            <div class="portrait-frame">
+              <img src="images/ccna 1.png" alt="Cisco CCNA Certificate 1" class="block w-full rounded-sm aspect-square object-cover" onerror="this.src='images/cert-ccna.jpg'" />
+            </div>
+            <div class="mt-5">
+              <span class="text-2xl">🏆</span>
+              <h3 class="font-display text-2xl font-bold mt-1">Cisco CCNA Certificate</h3>
+              <p class="font-serif italic text-stone-300">Routing, switching &amp; network infrastructure fundamentals</p>
+            </div>
+          </div>
+
+          <div class="group text-center">
+            <div class="portrait-frame">
+              <img src="images/cisco 1.png" alt="Cisco CCNA Certificate 2" class="block w-full rounded-sm aspect-square object-cover" onerror="this.src='images/cert-cisco.jpg'" />
+            </div>
+            <div class="mt-5">
+              <span class="text-2xl">🎖️</span>
+              <h3 class="font-display text-2xl font-bold mt-1">Cisco Certified Network Associate</h3>
+              <p class="font-serif italic text-stone-300">Validated knowledge for modern enterprise networks</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="font-serif italic text-center text-[var(--color-gilded)] mb-6">— Featured journey banners —</p>
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="overflow-hidden rounded-md border-2 border-stone-900">
+            <img src="images/banner-server.jpg" alt="Server" class="h-40 w-full object-cover hover:scale-110 transition duration-700" />
+          </div>
+          <div class="overflow-hidden rounded-md border-2 border-stone-900">
+            <img src="images/banner-cyber.jpg" alt="Cybersecurity" class="h-40 w-full object-cover hover:scale-110 transition duration-700" />
+          </div>
+          <div class="overflow-hidden rounded-md border-2 border-stone-900">
+            <img src="images/banner-network.jpg" alt="Networking" class="h-40 w-full object-cover hover:scale-110 transition duration-700" />
+          </div>
+          <div class="overflow-hidden rounded-md border-2 border-stone-900">
+            <img src="images/banner-mobile.jpg" alt="Mobile Apps" class="h-40 w-full object-cover hover:scale-110 transition duration-700" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter VII: From the Journal -->
+    <section id="blog" class="paper-grain py-24">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="text-center mb-14">
+          <p class="font-serif italic text-lg text-[var(--color-burgundy)]">~ Chapter VII ~</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold mt-2 text-[var(--color-ink)]">From the Journal</h2>
+          <div class="ornate-divider mx-auto mt-5 w-48"><span>✦</span></div>
+          <p class="font-serif text-stone-600 max-w-xl mx-auto mt-2 text-lg">
+            Thoughts, tutorials, and practical notes on networking, cybersecurity, and tech innovation.
+          </p>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-3">
+          <article class="group rounded-md overflow-hidden border-2 border-stone-900 bg-[var(--color-parchment-deep)] hover:shadow-xl transition duration-500 flex flex-col">
+            <div class="overflow-hidden h-52 relative border-b-2 border-stone-900">
+              <img src="images/banner-network.jpg" alt="Subnetting Without Tears" class="h-full w-full object-cover group-hover:scale-110 transition duration-700" />
+              <span class="absolute top-3 left-3 rounded-full bg-[var(--color-burgundy)] border border-stone-900 px-3 py-1 text-xs font-serif text-[var(--color-parchment)]">
+                Networking
+              </span>
+            </div>
+            <div class="p-6 flex flex-1 flex-col">
+              <p class="font-serif italic text-[var(--color-burgundy)] text-sm mb-1">Networking · May 2026</p>
+              <h3 class="font-display text-2xl font-bold text-[var(--color-ink)] leading-snug">Subnetting Without Tears</h3>
+              <p class="font-serif mt-2 text-stone-700 text-sm leading-relaxed flex-1">A CCNA-inspired walkthrough that turns subnetting from a nightmare into a five-minute calculation you can do in your head.</p>
+              <div class="mt-5 pt-3 border-t-2 border-stone-900 flex justify-between items-center">
+                <a href="blog-detail.html?slug=subnetting-without-tears" class="inline-flex items-center gap-2 font-serif italic text-[var(--color-burgundy)] font-semibold hover:underline">
+                  Read more &rarr;
+                </a>
+                <button class="quick-read-btn text-sm font-serif italic text-stone-600 hover:text-[var(--color-burgundy)] inline-flex items-center gap-1" data-slug="subnetting-without-tears">
+                  <svg class="h-3.5 w-3.5 fill-current text-[var(--color-burgundy)]" viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+                  Quick Read
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="group rounded-md overflow-hidden border-2 border-stone-900 bg-[var(--color-parchment-deep)] hover:shadow-xl transition duration-500 flex flex-col">
+            <div class="overflow-hidden h-52 relative border-b-2 border-stone-900">
+              <img src="images/banner-cyber.jpg" alt="Five Habits That Keep You Safe Online" class="h-full w-full object-cover group-hover:scale-110 transition duration-700" />
+              <span class="absolute top-3 left-3 rounded-full bg-[var(--color-burgundy)] border border-stone-900 px-3 py-1 text-xs font-serif text-[var(--color-parchment)]">
+                Cybersecurity
+              </span>
+            </div>
+            <div class="p-6 flex flex-1 flex-col">
+              <p class="font-serif italic text-[var(--color-burgundy)] text-sm mb-1">Cybersecurity · Apr 2026</p>
+              <h3 class="font-display text-2xl font-bold text-[var(--color-ink)] leading-snug">Five Habits That Keep You Safe Online</h3>
+              <p class="font-serif mt-2 text-stone-700 text-sm leading-relaxed flex-1">No fancy tools required. These five everyday habits protect your digital life from the majority of modern cyberattacks.</p>
+              <div class="mt-5 pt-3 border-t-2 border-stone-900 flex justify-between items-center">
+                <a href="blog-detail.html?slug=five-habits-that-keep-you-safe-online" class="inline-flex items-center gap-2 font-serif italic text-[var(--color-burgundy)] font-semibold hover:underline">
+                  Read more &rarr;
+                </a>
+                <button class="quick-read-btn text-sm font-serif italic text-stone-600 hover:text-[var(--color-burgundy)] inline-flex items-center gap-1" data-slug="five-habits-that-keep-you-safe-online">
+                  <svg class="h-3.5 w-3.5 fill-current text-[var(--color-burgundy)]" viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+                  Quick Read
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="group rounded-md overflow-hidden border-2 border-stone-900 bg-[var(--color-parchment-deep)] hover:shadow-xl transition duration-500 flex flex-col">
+            <div class="overflow-hidden h-52 relative border-b-2 border-stone-900">
+              <img src="images/banner-mobile.jpg" alt="Designing Apps Users Actually Open" class="h-full w-full object-cover group-hover:scale-110 transition duration-700" />
+              <span class="absolute top-3 left-3 rounded-full bg-[var(--color-burgundy)] border border-stone-900 px-3 py-1 text-xs font-serif text-[var(--color-parchment)]">
+                Mobile
+              </span>
+            </div>
+            <div class="p-6 flex flex-1 flex-col">
+              <p class="font-serif italic text-[var(--color-burgundy)] text-sm mb-1">Mobile · Mar 2026</p>
+              <h3 class="font-display text-2xl font-bold text-[var(--color-ink)] leading-snug">Designing Apps Users Actually Open</h3>
+              <p class="font-serif mt-2 text-stone-700 text-sm leading-relaxed flex-1">Building a great app is only half the battle. Here is how to make users want to return to it every day.</p>
+              <div class="mt-5 pt-3 border-t-2 border-stone-900 flex justify-between items-center">
+                <a href="blog-detail.html?slug=designing-apps-users-actually-open" class="inline-flex items-center gap-2 font-serif italic text-[var(--color-burgundy)] font-semibold hover:underline">
+                  Read more &rarr;
+                </a>
+                <button class="quick-read-btn text-sm font-serif italic text-stone-600 hover:text-[var(--color-burgundy)] inline-flex items-center gap-1" data-slug="designing-apps-users-actually-open">
+                  <svg class="h-3.5 w-3.5 fill-current text-[var(--color-burgundy)]" viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+                  Quick Read
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-12 text-center">
+          <a href="blog.html" class="btn-secondary">
+            Browse all journal entries &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter VIII: Let's Talk (Contact) -->
+    <section id="contact" class="paper-grain py-24">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="text-center mb-14">
+          <p class="font-serif italic text-lg text-[var(--color-burgundy)]">~ Chapter VIII ~</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold mt-2 text-[var(--color-ink)]">Let's Talk</h2>
+          <div class="ornate-divider mx-auto mt-5 w-48"><span>✦</span></div>
+        </div>
+
+        <div class="grid gap-10 md:grid-cols-2">
+          <!-- Reach Out Card -->
+          <div class="rounded-md border-2 border-[var(--color-ink)] bg-[var(--color-parchment-deep)] p-8 shadow-sm">
+            <h3 class="font-display text-3xl font-bold text-[var(--color-ink)]">Reach Out</h3>
+            <p class="font-serif italic mt-1 text-stone-600">Always open to projects, collaborations, IT consultation, and tech conversations.</p>
+
+            <ul class="mt-6 space-y-4 font-serif text-[18px] text-stone-800">
+              <li class="flex items-center gap-3.5">
+                <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[var(--color-burgundy)] text-[var(--color-parchment)] shadow-sm">
+                  <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2a1.003 1.003 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                </span>
+                <a href="tel:+255766456455" class="hover:text-[var(--color-burgundy)] transition font-semibold">+255 766 456 455</a>
+              </li>
+              <li class="flex items-center gap-3.5">
+                <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[var(--color-burgundy)] text-[var(--color-parchment)] shadow-sm">
+                  <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </span>
+                <a href="mailto:jarvismagira@gmail.com" class="hover:text-[var(--color-burgundy)] transition font-semibold">jarvismagira@gmail.com</a>
+              </li>
+              <li class="flex items-center gap-3.5">
+                <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[var(--color-burgundy)] text-[var(--color-parchment)] shadow-sm">
+                  <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                </span>
+                <span class="font-semibold">Dar es Salaam, Tanzania</span>
+              </li>
+            </ul>
+
+            <div class="ornate-divider my-6"><span>✦</span></div>
+
+            <p class="font-serif text-sm font-semibold text-stone-700 mb-3">Connect on Social Media:</p>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://www.linkedin.com/in/jarvis-lameck-b048a9386?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noreferrer" class="btn-primary">
+                <svg class="h-4 w-4 fill-current inline" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24Z"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://www.instagram.com/jarvx_official?igsi=Mm56eWV3NnhkZ3I3" target="_blank" rel="noreferrer" class="btn-gold">
+                <svg class="h-4 w-4 fill-current inline" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                Instagram
+              </a>
+            </div>
+          </div>
+
+          <!-- Send a Message Form -->
+          <form id="contact-form" class="rounded-md bg-[var(--color-ink)] p-8 text-[var(--color-parchment)] shadow-lg">
+            <h3 class="font-display text-3xl font-bold">Send a Message</h3>
+            <p class="font-serif italic text-[var(--color-gilded)]">A project inquiry, collaboration idea, or a simple hello.</p>
+
+            <div id="contact-form-feedback" class="mt-3 font-serif text-sm"></div>
+
+            <div class="mt-5 space-y-4">
+              <div>
+                <input id="contact-name" name="name" aria-label="Your full name" required class="w-full rounded-sm border border-[var(--color-gilded)]/40 bg-transparent px-4 py-3 font-serif placeholder:text-stone-400 focus:outline-none focus:border-[var(--color-gilded)] text-white" placeholder="Your full name" />
+              </div>
+              <div>
+                <input id="contact-email" name="email" type="email" aria-label="Your email address" required class="w-full rounded-sm border border-[var(--color-gilded)]/40 bg-transparent px-4 py-3 font-serif placeholder:text-stone-400 focus:outline-none focus:border-[var(--color-gilded)] text-white" placeholder="Your email address" />
+              </div>
+              <div>
+                <textarea id="contact-message" name="message" rows="5" aria-label="Your message" required class="w-full rounded-sm border border-[var(--color-gilded)]/40 bg-transparent px-4 py-3 font-serif placeholder:text-stone-400 focus:outline-none focus:border-[var(--color-gilded)] text-white" placeholder="Tell me about your project or inquiry..."></textarea>
+              </div>
+              <button type="submit" class="w-full btn-gold justify-center py-3.5 text-base gap-2">
+                <span>Send Message</span>
+                <svg class="h-4 w-4 fill-current inline" viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[var(--color-ink)] text-[var(--color-parchment)] mt-auto border-t border-[var(--color-gilded)]/20">
+    <div class="mx-auto max-w-7xl px-6 py-14 grid gap-10 md:grid-cols-3">
+      <div>
+        <p class="font-display text-3xl font-bold text-[var(--color-parchment)]">Jarvis Lameck</p>
+        <p class="font-serif italic text-[var(--color-gilded)] mt-1.5 text-lg">IT Expert · Software Developer</p>
+        <p class="mt-4 font-serif text-base text-[var(--color-parchment)]/80">Dar es Salaam, Tanzania</p>
+      </div>
+      <div>
+        <p class="font-display text-xl font-semibold text-[var(--color-gilded)] mb-4">Explore</p>
+        <ul class="space-y-2.5 font-serif text-base text-[var(--color-parchment)]/90">
+          <li><a href="#about" class="hover:text-[var(--color-gilded)] transition block">About</a></li>
+          <li><a href="#projects" class="hover:text-[var(--color-gilded)] transition block">Projects</a></li>
+          <li><a href="blog.html" class="hover:text-[var(--color-gilded)] transition block">Blog</a></li>
+          <li><a href="#contact" class="hover:text-[var(--color-gilded)] transition block">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-display text-xl font-semibold text-[var(--color-gilded)] mb-4">Connect</p>
+        <div class="flex items-center gap-3">
+          <a href="https://www.instagram.com/jarvx_official?igsi=Mm56eWV3NnhkZ3I3" target="_blank" rel="noreferrer" title="Instagram" class="w-10 h-10 rounded-full border border-[var(--color-gilded)]/50 flex items-center justify-center text-[var(--color-parchment)] hover:bg-[var(--color-burgundy)] hover:border-[var(--color-burgundy)] transition">
+            <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/jarvis-lameck-b048a9386?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noreferrer" title="LinkedIn / GitHub" class="w-10 h-10 rounded-full border border-[var(--color-gilded)]/50 flex items-center justify-center text-[var(--color-parchment)] hover:bg-[var(--color-burgundy)] hover:border-[var(--color-burgundy)] transition">
+            <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12Z"/></svg>
+          </a>
+          <a href="mailto:jarvismagira@gmail.com" title="Email" class="w-10 h-10 rounded-full border border-[var(--color-gilded)]/50 flex items-center justify-center text-[var(--color-parchment)] hover:bg-[var(--color-burgundy)] hover:border-[var(--color-burgundy)] transition">
+            <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-[var(--color-gilded)]/20">
+      <div class="mx-auto max-w-7xl px-6 py-5 flex flex-wrap items-center justify-between gap-4 text-sm font-serif text-[var(--color-parchment)]/80">
+        <p>Copyright © 2026 Jarvis Lameck. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-[var(--color-gilded)] transition">Privacy Policy</a>
+          <span>|</span>
+          <a href="#" class="hover:text-[var(--color-gilded)] transition">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick Reader Modal Overlay -->
+  <div id="blog-modal-overlay" class="modal-overlay">
+    <div class="modal-content">
+      <button id="blog-modal-close" class="modal-close" aria-label="Close reader">&times;</button>
+      <div id="blog-modal-body">
+        <!-- Dynamic post reader content -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
