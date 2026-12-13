@@ -1,10 +1,28 @@
 document.addEventListener('DOMContentLoaded', function () {
-  // 1. Mobile Navigation Toggle
+  // 1. Mobile Navigation Toggle & Auto-Close Handlers
   const mobileToggle = document.getElementById('mobile-menu-toggle');
   const mobileNav = document.getElementById('mobile-nav');
   if (mobileToggle && mobileNav) {
-    mobileToggle.addEventListener('click', function () {
+    mobileToggle.addEventListener('click', function (e) {
+      e.stopPropagation();
       mobileNav.classList.toggle('hidden');
+    });
+
+    // Auto-close menu when any link inside mobile drawer is clicked
+    const mobileNavLinks = mobileNav.querySelectorAll('a');
+    mobileNavLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        mobileNav.classList.add('hidden');
+      });
+    });
+
+    // Close menu when clicking anywhere outside the mobile drawer
+    document.addEventListener('click', function (e) {
+      if (!mobileNav.classList.contains('hidden')) {
+        if (!mobileNav.contains(e.target) && !mobileToggle.contains(e.target)) {
+          mobileNav.classList.add('hidden');
+        }
+      }
     });
   }
 
