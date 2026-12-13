@@ -104,6 +104,48 @@ body {
   font-weight: bold;
 }
 
+/* ==========================================================================
+   CONTINUOUS GOLDEN RIBBON HOVERING & GLOWING ANIMATIONS
+   ========================================================================== */
+
+/* 1. Continuous Floating / Hovering Animation */
+@keyframes ribbonHoverFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* 2. Continuous Golden Ribbon Glow Animation */
+@keyframes ribbonGoldenGlow {
+  0%, 100% {
+    box-shadow:
+      0 0 8px rgba(201, 162, 74, 0.4),
+      inset 0 0 3px rgba(255, 243, 179, 0.4);
+  }
+  50% {
+    box-shadow:
+      0 0 20px rgba(255, 243, 179, 0.8),
+      0 0 32px rgba(201, 162, 74, 0.6),
+      inset 0 0 8px rgba(255, 243, 179, 0.9);
+  }
+}
+
+/* 3. Metallic Satin Light Beam Slide Animation */
+@keyframes ribbonSatinGleam {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
 /* Picture Frame / Portrait Frame Styling - Classic Gold Satin Ribbon Frame */
 .portrait-frame,
 .ribbon-frame {
@@ -118,22 +160,24 @@ body {
     #e5c158 82%,
     #fff3b3 100%
   );
+  background-size: 200% 200%;
   border: 1px solid #6e5004;
   border-radius: 4px;
-  box-shadow:
-    inset 0 0 6px rgba(0, 0, 0, 0.5),
-    inset 0 0 2px rgba(255, 255, 255, 0.9),
-    0 12px 30px rgba(0, 0, 0, 0.35);
+  animation:
+    ribbonHoverFloat 4s ease-in-out infinite,
+    ribbonGoldenGlow 3s ease-in-out infinite,
+    ribbonSatinGleam 6s ease infinite;
+  will-change: transform, box-shadow, background-position;
   transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .portrait-frame:hover,
 .ribbon-frame:hover {
-  transform: translateY(-4px) scale(1.01);
+  transform: translateY(-10px) scale(1.02);
   box-shadow:
-    inset 0 0 6px rgba(0, 0, 0, 0.5),
-    inset 0 0 2px rgba(255, 255, 255, 0.9),
-    0 20px 40px rgba(0, 0, 0, 0.45);
+    0 0 30px rgba(255, 243, 179, 0.95),
+    0 0 50px rgba(201, 162, 74, 0.7),
+    inset 0 0 10px rgba(255, 243, 179, 1);
 }
 
 .portrait-frame img,
@@ -492,9 +536,14 @@ footer {
 /* Golden Satin Ribbon Border Utility & Overrides */
 .border-stone-900,
 .border-2.border-stone-900,
-.border-black-bold {
+.border-black-bold,
+article,
+.modal-content,
+.reader-container,
+.video-frame-container {
   border-color: #c9a24a !important;
   border-image: linear-gradient(135deg, #fff3b3 0%, #c9a24a 25%, #6e5004 50%, #c9a24a 75%, #fff3b3 100%) 1 !important;
+  animation: ribbonGoldenGlow 3.5s ease-in-out infinite;
 }
 
 .border-b-2.border-stone-900,
@@ -517,6 +566,7 @@ footer {
 .tag-btn,
 #mobile-menu-toggle {
   border: 2px solid #c9a24a !important;
+  animation: ribbonGoldenGlow 3s ease-in-out infinite;
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.5),
     inset 0 -1px 0 rgba(0, 0, 0, 0.3),
