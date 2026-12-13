@@ -10,6 +10,13 @@
 </head>
 <body class="paper-grain text-stone-900 min-h-screen flex flex-col">
 
+  <!-- Classic Masthead Sub-Bar -->
+  <div class="classic-masthead-bar">
+    <span>Vol. I — Edition 2025</span>
+    <span class="hidden sm:inline">Dar es Salaam, Tanzania</span>
+    <span>Est. 2024</span>
+  </div>
+
   <!-- Navigation Header -->
   <header class="sticky top-0 z-50 paper-grain border-b border-[var(--color-gilded)]/40 backdrop-blur">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
@@ -30,8 +37,9 @@
           Hire me <span>&rarr;</span>
         </a>
       </div>
-      <button id="mobile-menu-toggle" class="md:hidden text-2xl p-2 text-stone-800">
-        ☰
+      <button id="mobile-menu-toggle" aria-label="Toggle Navigation Menu" class="md:hidden flex items-center gap-1.5 px-3 py-1.5 border-2 border-stone-900 bg-[var(--color-parchment-deep)] text-stone-900 font-serif font-bold text-sm rounded shadow-sm hover:bg-[var(--color-burgundy)] hover:text-[var(--color-parchment)] transition-colors">
+        <span>Menu</span>
+        <span class="text-base">☰</span>
       </button>
     </div>
     <!-- Mobile Navigation Drawer -->
